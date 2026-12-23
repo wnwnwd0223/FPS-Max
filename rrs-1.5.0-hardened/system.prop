@@ -1,0 +1,11 @@
+# 由 resetprop 读取
+ro.vendor.display.fod_monitor_default_fps=
+ro.vendor.mi_sf.ltpo.support=true
+ro.vendor.mi_sf.aod_mode_ddic_refresh_rate=1
+
+# === 185Hz 锁死防抢加固（可在 WebUI「185Hz 防抢加固」卡片逐项开关） ===
+persist.sys.smartpower.limit.max.refresh.rate=185
+persist.sys.smartpower.limit.normal.max.refresh.rate.enable=false
+ro.vendor.mi_sf.ticket_grab_lock_refresh_rate=185
+ro.vendor.fps.switch.thermal=false
+ro.vendor.display.video_or_camera_fps.support=false
